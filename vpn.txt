@@ -10,7 +10,6 @@ vless://be139ef0-3768-409c-82d9-d759dbcb4458@50.7.221.219:443?encryption=none&se
 
 vless://dbf3f074-3b18-43f3-b82a-debd8c879c69@136.176.68.34:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo&security=reality&sid=a6040129ad7f4b74&sni=www.apple.com&type=tcp#🇬🇧 Великобритания 1 GTHost
 
-vless://618f55cd-951d-411e-aa0f-ef8adc64930b@3f06c9x.es17.hopnode.icu:443?type=xhttp&security=reality&sni=3f06c9x.es17.hopnode.icu&fp=firefox&pbk=PdmYe9BevNRmVYsQVnPEGYsXC_AX-vREGluwrhTem34&sid=095e66fc8fd4b8b7&spx=%2F&path=%2Feaedf02c67cc&mode=auto#%F0%9F%87%AA%F0%9F%87%B8%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%C2%B7%20tgproxy.pink
 
 
 
